@@ -1,10 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@600..700&display=block');
 @import 'tailwindcss';
+
+@font-face { font-family: 'Inter:Regular'; src: url('https://static.figma.com/font/Inter_1') format('woff2'); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Inter:Semi Bold'; src: url('https://static.figma.com/font/Inter_1') format('woff2'); font-style: normal; font-weight: 600; font-display: swap; }
+@font-face { font-family: 'Manrope:Bold'; src: url('https://static.figma.com/font/Manrope_wght__1') format('woff2'); font-style: normal; font-weight: 700; font-display: swap; }
+@font-face { font-family: 'Manrope:SemiBold'; src: url('https://static.figma.com/font/Manrope_wght__1') format('woff2'); font-style: normal; font-weight: 600; font-display: swap; }
+@font-face { font-family: 'Noto Sans Math:Regular'; src: url('https://static.figma.com/font/NotoSansMath-Regular_1') format('woff2'); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Noto Sans Symbols2:Regular'; src: url('https://static.figma.com/font/NotoSansSymbols2-Regular_5') format('woff2'); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Noto Sans Symbols:Bold'; src: url('https://static.figma.com/font/NotoSansSymbols-VF_2') format('woff2'); font-style: normal; font-weight: 700; font-display: swap; }
+@font-face { font-family: 'Noto Sans:Bold'; src: url('https://static.figma.com/font/NotoSans-VF_3') format('woff2'); font-style: normal; font-weight: 700; font-display: swap; }
+@font-face { font-family: 'Spline Sans Mono:Medium'; src: url('https://static.figma.com/font/SplineSansMono_wght__2') format('woff2'); font-style: normal; font-weight: 500; font-display: swap; }
+@font-face { font-family: 'Spline Sans Mono:SemiBold'; src: url('https://static.figma.com/font/SplineSansMono_wght__2') format('woff2'); font-style: normal; font-weight: 600; font-display: swap; }
+
+@theme {
+  --color-brand: #30205c;
+  --color-deep: #21143f;
+  --color-ink: #24212d;
+  --color-muted: #5f5d69;
+  --color-panel: #f2f3f7;
+  --color-soft: #f8f8fb;
+  --color-line: #e6e4ec;
+  --font-sans: 'Inter:Regular', Arial, sans-serif;
+  --font-label: 'Inter:Semi Bold', Arial, sans-serif;
+  --font-title: 'Manrope:Bold', Arial, sans-serif;
+  --font-subtitle: 'Manrope:SemiBold', Arial, sans-serif;
+  --font-id: 'Spline Sans Mono:Medium', monospace;
+}
 
 @layer base {
   html {
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
+
+  body { color: var(--color-ink); background: white; }
+  :where(button, select) { cursor: pointer; }
 
   :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
     outline: 2px solid currentColor;

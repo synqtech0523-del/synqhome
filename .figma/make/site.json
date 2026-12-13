@@ -1,1 +1,10 @@
-{}
+{
+  "description": "Explore SYNQ HOME’s residential developments, available properties, company services and real estate insights, or contact the team to arrange an inspection.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
